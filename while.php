@@ -4,10 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-</head>
-<body>
 
-    <style>
+     <style>
     * { box-sizing: border-box; }
 
     body {
@@ -95,6 +93,12 @@
     p.row-item:first-of-type { border-radius: 12px 12px 0 0; }
     p.row-item:last-of-type  { border-bottom: none; border-radius: 0 0 12px 12px; }
     </style>
+
+
+</head>
+<body>
+
+   
 
     <?php
         echo "<h1 style='color:red'>W1 - adithep phadungthamchaiyo Bit.2/3 No.17</h1>";
